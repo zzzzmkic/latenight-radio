@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>门｜长夜电台</title>
+<meta name="description" content="一扇留着没关的门，门上没有把手，只有一个四位数的转盘。">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body data-page="lock">
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html" aria-label="长夜电台 首页">
+      <span class="dial" aria-hidden="true"><i></i></span>
+      <span class="brand-text"><b>长夜电台</b><small>MIDNIGHT ARCHIVE · 2007</small></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="schedule.html">节目单</a>
+      <a href="archive.html">档案库</a>
+      <a href="guide.html">卡住了？</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap page-head" style="text-align:center">
+    <p class="kicker center">THE DOOR</p>
+    <h1>一扇留着没关的门</h1>
+    <p class="lead" style="margin-left:auto;margin-right:auto">信里提到的门。门上没有把手，只有一个四位数的转盘。</p>
+  </section>
+
+  <section class="wrap section">
+    <div class="door">
+      <span class="door-label">输入四位数字</span>
+      <input class="code-input" id="code" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="····" aria-label="四位数字密码">
+      <p class="form-msg" id="door-msg" role="status"></p>
+      <button class="btn" type="button" onclick="checkDoor()">推门</button>
+      <p class="dim" style="margin:18px 0 0;font-size:12.5px">提示：不是密码学，只是一个日期。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>长夜电台 · 存档镜像 · 2007.10.28 — 2007.11.03</p>
+    <p class="dim"><span class="progress" id="progress">已拾取信号 0 / 5</span> · 非官方复刻</p>
+  </div>
+</footer>
+<script src="arg.js?v=2"></script>
+</body>
+</html>

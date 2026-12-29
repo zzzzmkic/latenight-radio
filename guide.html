@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>卡住了？｜长夜电台</title>
+<meta name="description" content="分步提示：不直接给答案，只告诉你该往哪里看。">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body data-page="guide">
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html" aria-label="长夜电台 首页">
+      <span class="dial" aria-hidden="true"><i></i></span>
+      <span class="brand-text"><b>长夜电台</b><small>MIDNIGHT ARCHIVE · 2007</small></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="schedule.html">节目单</a>
+      <a href="archive.html">档案库</a>
+      <a href="guide.html" class="on">卡住了？</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap page-head">
+    <p class="kicker">HINTS / 提示</p>
+    <h1>卡住了？</h1>
+    <p class="lead">这里不直接写答案，只告诉你该往哪里看。每一步都点开才看得到，能不看就别看。</p>
+  </section>
+
+  <section class="wrap section">
+    <details class="hint">
+      <summary>1. 第 7 期的频率到底是多少？</summary>
+      <div class="hint-body">
+        <p>答案不在页面上，在首页的网页源代码里。手机浏览器可以在地址前加 <code>view-source:</code>，或者用电脑看源码；页面最底下有一行注释。</p>
+        <p>频点是 <code>87.6</code>。去「调频台」，把滑块拖到 87.6 附近（87.4–87.7 都会锁定）。</p>
+      </div>
+    </details>
+
+    <details class="hint">
+      <summary>2. 磁带编号 B-07 从哪来？</summary>
+      <div class="hint-body">
+        <p>调频台锁定 87.6 后，录音残留会告诉你：那盘没有编号的磁带，编号是 <code>B-07</code>。</p>
+        <p>去「档案库」最下面的输入框，输入 <code>B07</code> 或 <code>B-07</code>，就能调出 B-07 文件夹。</p>
+      </div>
+    </details>
+
+    <details class="hint">
+      <summary>3. 404 页那串乱码是什么？</summary>
+      <div class="hint-body">
+        <p>它是 Base64 编码。拿去解码，会得到 <code>guestbook.html</code>。把这个文件名接在网址后面（或者本地地址后面），就是隐藏的「听众留言」页。</p>
+        <p>不想解码也可以：B-07 文件夹里点「无名文件」就会到 404 页，乱码在那里。</p>
+      </div>
+    </details>
+
+    <details class="hint">
+      <summary>4. 门的四位数字怎么解？</summary>
+      <div class="hint-body">
+        <p>看「未寄出的听众来信」的四段正文。把每段第一个字竖着读一遍：<b>十、一、月、三</b>。</p>
+        <p>那就是 11 月 3 日，所以密码是 <code>1103</code>。</p>
+      </div>
+    </details>
+
+    <details class="hint">
+      <summary>5. 最后的四个字是什么？</summary>
+      <div class="hint-body">
+        <p>这档午夜节目的名字，就是那句「凌晨零点，无人接听」里的 <code>无人接听</code>。</p>
+        <p>回到首页，在「最后的口令」里输入它，就会进入结局。</p>
+      </div>
+    </details>
+
+    <details class="hint">
+      <summary>6. 完整流程（不想解谜直接看这里）</summary>
+      <div class="hint-body">
+        <p>首页看源码得 87.6 → 调频台锁定 87.6 得 B-07 → 档案库输入 B-07 → 打开值班日志和来信 → 无名文件进 404 → Base64 解出 guestbook.html → 留言板确认「信里有门」→ 来信四段首字「十一月三」→ 门输入 1103 → 门后真相 → 首页输入「无人接听」→ 结局。</p>
+      </div>
+    </details>
+
+    <details class="hint">
+      <summary>7. 进度怎么保存？想重来怎么办？</summary>
+      <div class="hint-body">
+        <p>找到过的线索保存在你当前浏览器的本地存储里，换浏览器或换设备就会重新开始。</p>
+        <p>想从头再走一遍，点下面的按钮清空进度即可。</p>
+      </div>
+    </details>
+
+    <div class="actions" style="margin-top:22px">
+      <button class="btn ghost" type="button" onclick="resetProgress()">清空进度，重新走一遍</button>
+      <a class="btn ghost" href="index.html">回到首页</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>长夜电台 · 存档镜像 · 2007.10.28 — 2007.11.03</p>
+    <p class="dim"><span class="progress" id="progress">已拾取信号 0 / 5</span> · 非官方复刻</p>
+  </div>
+</footer>
+<script src="arg.js?v=2"></script>
+</body>
+</html>
