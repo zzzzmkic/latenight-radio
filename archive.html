@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>档案库｜长夜电台</title>
+<meta name="description" content="长夜电台的旧档案：节目录音、值班日志、听众来信与一份被锁住的文件夹。">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body data-page="archive">
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html" aria-label="长夜电台 首页">
+      <span class="dial" aria-hidden="true"><i></i></span>
+      <span class="brand-text"><b>长夜电台</b><small>MIDNIGHT ARCHIVE · 2007</small></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="schedule.html">节目单</a>
+      <a href="archive.html" class="on">档案库</a>
+      <a href="guide.html">卡住了？</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap page-head">
+    <p class="kicker">ARCHIVE / 档案库</p>
+    <h1>他留下的东西，<br>锁在编号后面。</h1>
+    <p class="lead">公开的录音都在别处。下面这几份，是当年没来得及归档的材料——其中两把锁，需要同一盘磁带的编号。</p>
+  </section>
+
+  <section class="wrap section">
+    <div class="panel">
+      <ul class="rows">
+        <li class="row">
+          <span class="row-id">A-01</span>
+          <span class="row-main"><b>节目录音 第 1–6 期</b><small>完整存于节目单，可逐期查看。</small></span>
+          <span class="tag">已归档</span>
+        </li>
+        <li class="row">
+          <span class="row-id">A-02</span>
+          <span class="row-main"><b>节目片头（残）</b><small>只有 14 秒电流声，没有片头曲。</small></span>
+          <span class="tag">已归档</span>
+        </li>
+        <li class="row locked">
+          <span class="row-id">L-07</span>
+          <span class="row-main"><b>第 7 夜值班日志</b><small>00:00 到 00:14，有人一直坐在直播间里。</small></span>
+          <span class="tag lock">需编号</span>
+        </li>
+        <li class="row locked">
+          <span class="row-id">X-01</span>
+          <span class="row-main"><b>未寄出的听众来信</b><small>信封上没有收件人，内文分成了四段。</small></span>
+          <span class="tag lock">需编号</span>
+        </li>
+        <li class="row locked">
+          <span class="row-id">——</span>
+          <span class="row-main"><b>无名文件</b><small>文件路径是空的，链接也已经损坏。</small></span>
+          <span class="tag lock">需编号</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="sec-head"><h2>调取未归档文件</h2><span>TAPE ID</span></div>
+    <div class="panel">
+      <p class="dim" style="margin:0">输入那盘没有编号的磁带编号。格式像「A-01」这样：字母、数字和连字符。</p>
+      <div class="field">
+        <input class="input" id="tape-code" type="text" autocomplete="off" placeholder="输入磁带编号" aria-label="磁带编号">
+        <button class="btn" type="button" onclick="unlockArchive()">调取</button>
+      </div>
+      <p class="form-msg" id="archive-msg" role="status"></p>
+    </div>
+  </section>
+
+  <section class="wrap section folder" id="folder" hidden>
+    <div class="sec-head"><h2>B-07 文件夹</h2><span>UNLOCKED</span></div>
+    <a class="file" href="log.html">
+      <span><b>第 7 夜值班日志</b><small>2007-11-03 · 夜班：许 · 一页手写记录</small></span>
+      <span class="arrow">→</span>
+    </a>
+    <a class="file" href="letter.html">
+      <span><b>未寄出的听众来信</b><small>投稿箱最底下的一封，没有收件人</small></span>
+      <span class="arrow">→</span>
+    </a>
+    <a class="file" href="void.html">
+      <span><b>无名文件</b><small>链接已损坏。错误日志里多了一行看不懂的东西。</small></span>
+      <span class="arrow">→</span>
+    </a>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>长夜电台 · 存档镜像 · 2007.10.28 — 2007.11.03</p>
+    <p class="dim"><span class="progress" id="progress">已拾取信号 0 / 5</span> · 非官方复刻</p>
+  </div>
+</footer>
+<script src="arg.js?v=2"></script>
+</body>
+</html>

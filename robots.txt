@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /void.html
+
+# 有些东西不写在导航里。

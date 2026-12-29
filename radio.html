@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>调频台｜长夜电台</title>
+<meta name="description" content="把频率对准那一夜，收听第 7 期残留的录音。">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body data-page="radio">
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html" aria-label="长夜电台 首页">
+      <span class="dial" aria-hidden="true"><i></i></span>
+      <span class="brand-text"><b>长夜电台</b><small>MIDNIGHT ARCHIVE · 2007</small></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="schedule.html">节目单</a>
+      <a href="archive.html">档案库</a>
+      <a href="guide.html">卡住了？</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap page-head">
+    <p class="kicker">TUNER / 调频台</p>
+    <h1>把频率，<br>对准那一夜。</h1>
+    <p class="lead">旧收音机还能收到这个频段。范围 85.0 – 108.0 MHz。节目单说，那晚的频率「一直没有换」。</p>
+  </section>
+
+  <section class="wrap section">
+    <div class="tuner" id="tuner">
+      <div class="freq-wrap">
+        <p class="freq"><span id="freq-num">93.2</span><small>MHz</small></p>
+      </div>
+      <p class="freq-status" id="freq-status">NOISE · 没有信号</p>
+      <canvas id="scope" class="scope" width="640" height="110" aria-hidden="true"></canvas>
+      <input id="freq-slider" class="range" type="range" min="85" max="108" step="0.1" value="93.2" aria-label="调频频率">
+      <div class="tune-tools">
+        <div class="actions" style="margin:0;gap:8px">
+          <button class="btn ghost small" type="button" data-step="-0.1">− 0.1</button>
+          <button class="btn ghost small" type="button" data-step="0.1">+ 0.1</button>
+        </div>
+        <span class="dim">调准之后，误差 0.2 以内会锁定信号</span>
+      </div>
+
+      <div class="transcript" id="transcript" hidden>
+        <span class="src">第 7 期录音残留 · 2007-11-03 00:13</span>
+        <p>……如果你听到这里，说明你还没睡。</p>
+        <p>我没有别的东西可以留给你们。</p>
+        <p>在档案库里，有一盘没有编号的磁带。它的编号是 <strong>B-07</strong>。</p>
+        <p>带上它，去调出那些没归档的东西。</p>
+      </div>
+
+      <div class="actions" style="margin-top:18px">
+        <a class="btn" id="to-archive" href="archive.html" hidden>去档案库调取</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>长夜电台 · 存档镜像 · 2007.10.28 — 2007.11.03</p>
+    <p class="dim"><span class="progress" id="progress">已拾取信号 0 / 5</span> · 非官方复刻</p>
+  </div>
+</footer>
+<script src="arg.js?v=2"></script>
+</body>
+</html>
